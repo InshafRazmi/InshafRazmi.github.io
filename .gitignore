@@ -1,0 +1,7 @@
+portfolio/node_modules/
+portfolio/dist/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example

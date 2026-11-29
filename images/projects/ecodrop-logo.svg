@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-label="EcoDrop logo">
+<defs>
+  <linearGradient id="bluegreen" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0875f8"/><stop offset=".45" stop-color="#05bafa"/><stop offset="1" stop-color="#1de89b"/></linearGradient>
+  <linearGradient id="greenblue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34e67c"/><stop offset=".55" stop-color="#06cad7"/><stop offset="1" stop-color="#0676ff"/></linearGradient>
+  <linearGradient id="leaf" x1=".16" y1=".87" x2=".82" y2=".12"><stop stop-color="#0872fa"/><stop offset=".48" stop-color="#01bdf1"/><stop offset="1" stop-color="#32e77f"/></linearGradient>
+  <linearGradient id="smallleaf" x1=".15" y1="1" x2=".85" y2="0"><stop stop-color="#06aafb"/><stop offset=".62" stop-color="#16dbc6"/><stop offset="1" stop-color="#37e879"/></linearGradient>
+  <linearGradient id="ecoText" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#07bbcf"/><stop offset="1" stop-color="#21df87"/></linearGradient>
+  <linearGradient id="dropText" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#00baef"/><stop offset="1" stop-color="#0474f9"/></linearGradient>
+</defs>
+<!-- Unfilled background is transparent. Wireless connection arcs -->
+<g fill="none" stroke-linecap="round" stroke-width="29">
+ <path d="M483 270 C368 330 287 451 307 587" stroke="url(#bluegreen)"/>
+ <path d="M464 359 C405 410 369 483 370 561" stroke="url(#bluegreen)"/>
+ <path d="M766 270 C881 330 962 451 937 587" stroke="url(#greenblue)"/>
+ <path d="M783 359 C841 410 879 483 879 561" stroke="url(#bluegreen)"/>
+ <path d="M374 619 C392 713 462 788 552 814" stroke="url(#greenblue)"/>
+ <path d="M875 619 C857 713 787 788 696 814" stroke="url(#greenblue)"/>
+</g>
+<!-- Central EcoDrop droplet outline -->
+<path d="M625 211 C575 293 522 364 476 440 C440 500 429 550 439 602 C451 681 517 751 623 761" fill="none" stroke="url(#bluegreen)" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M625 211 C675 299 731 369 777 445 C822 519 822 587 794 648 C768 703 724 748 656 758" fill="none" stroke="url(#greenblue)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Large fluid leaf, with negative-space bend -->
+<path fill="url(#leaf)" d="M624 231 C636 289 652 331 626 383 C601 432 552 460 511 500 C468 543 455 585 463 633 C473 697 520 737 593 742 C563 707 554 672 565 636 C578 588 618 562 657 523 C701 478 707 431 696 378 C684 313 649 259 624 231 Z"/>
+<!-- Small leaf rising inside the droplet -->
+<path fill="url(#smallleaf)" d="M615 747 C589 720 585 681 598 641 C611 600 643 577 683 553 C721 529 743 507 756 486 C773 561 768 623 733 676 C706 719 662 737 633 759 C626 758 619 754 615 747 Z"/>
+<!-- White cut out vein in small leaf -->
+<path fill="white" d="M605 735 C611 672 647 640 685 606 C703 590 721 574 735 559 C720 585 700 606 675 628 C638 661 619 695 615 755 Z"/>
+<!-- Drop footer dot -->
+<circle cx="625" cy="816" r="24" fill="url(#bluegreen)"/>
+<!-- Vector text on transparent background -->
+<text x="238" y="1019" font-family="Arial, Helvetica, sans-serif" font-size="189" font-weight="600" letter-spacing="-9" fill="url(#ecoText)">Eco</text>
+<text x="578" y="1019" font-family="Arial, Helvetica, sans-serif" font-size="189" font-weight="600" letter-spacing="-9" fill="url(#dropText)">Drop</text>
+</svg>
