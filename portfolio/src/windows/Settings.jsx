@@ -71,7 +71,9 @@ const Settings = () => {
               >
                 <span className="wallpaper-thumb">
                   <img
-                    src={(isDark ? wp.dark : wp.light).replace("/wallpapers/", "/wallpapers/thumbs/")}
+                    src={wp.id === "default"
+                      ? (isDark ? wp.dark : wp.light)
+                      : (isDark ? wp.dark : wp.light).replace("/wallpapers/", "/wallpapers/thumbs/")}
                     alt=""
                     decoding="async"
                     width="360"
