@@ -1,4 +1,4 @@
-/* Personal visual layer; the original desktop architecture is preserved. */
+/* Personal visual styling. */
 .welcome { background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; width: min(720px, calc(100vw - 600px)); top: 45%; padding: 30px 0; }
 .welcome-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #c8deff; font-size: 14px; padding: 8px 14px; border: 1px solid #75afff35; border-radius: 30px; background: #0a204c70; }
 .welcome-eyebrow span { height: 7px; width: 7px; background: #8be1bf; border-radius: 50%; box-shadow: 0 0 10px #8be1bf70; }

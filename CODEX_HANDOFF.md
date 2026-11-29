@@ -89,6 +89,5 @@ was not separately verified in a phone-sized browser during this session.
 The Mail app opens the visitor's email client unless a form endpoint is set.
 Project artwork is illustrative. No application server or database is required.
 
-Keep the credits to Mahdi Mortazavi's portfolio and Reza Abdollahi's original
-desktop design/code. Do not redesign the site unless a verified issue requires it.
+Do not redesign the site unless a verified issue requires it.
 Do not upload node_modules, local secrets, or machine-specific hosting files.

@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { Check, ArrowUpRight } from "lucide-react";
+import { Check } from "lucide-react";
 import WindowHeader from "../components/window/WindowHeader";
 import { useWindowContext } from "../components/window/WindowContext";
 import { wallpapers } from "#constants";
@@ -110,32 +110,6 @@ const Settings = () => {
                 <dd>{t("settings.shortcutsValue")}</dd>
               </div>
             )}
-            <div>
-              <dt>Template source</dt>
-              <dd>
-                <a
-                  href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi.github.io"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link ltr"
-                >
-                  github.com/Mahdi-mortazavi/Mahdi-mortazavi.github.io
-                </a>
-              </dd>
-            </div>
-            <div>
-              <dt>{t("settings.credit")}</dt>
-              <dd>
-                <a
-                  href="https://github.com/Rezaabdollahi7/portfolio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-link"
-                >
-                  {t("settings.creditValue")}
-                </a>
-              </dd>
-            </div>
           </dl>
         </section>
       </div>

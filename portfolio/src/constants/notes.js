@@ -24,11 +24,9 @@ export const notes = [
   { id: 'principles', title: 'How I work', emoji: '💡', date: 'Nov 2026', blocks: [
     { type: 'h1', text: 'Always learning. Always building.' }, { type: 'ul', items: funFacts },
   ]},
-  { id: 'credits', title: 'About this desktop', emoji: '⌘', date: 'Nov 2026', blocks: [
+  { id: 'desktop', title: 'About this desktop', emoji: '⌘', date: 'Nov 2026', blocks: [
     { type: 'h1', text: 'A familiar desktop. A personal portfolio.' },
     { type: 'p', text: 'Open the dock apps, drag windows, browse project folders, or use Spotlight to find your way around. On a phone, the desktop becomes an app-style home screen.' },
-    { type: 'h2', text: 'Credits' },
-    { type: 'p', text: 'Customized for Inshaf Razmi from [Mahdi Mortazavi’s portfolio](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi.github.io), built on the original desktop design and code by [Reza Abdollahi](https://github.com/Rezaabdollahi7/portfolio). Their window manager, dock, terminal, and mobile architecture power this experience.' },
   ]},
 ];
 export const notesFa = notes;

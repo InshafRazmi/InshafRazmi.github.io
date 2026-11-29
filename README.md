@@ -21,9 +21,4 @@ GitHub Pages publishes the root of the `main` branch. After editing the source,
 run `npm run build` in `portfolio/`, copy the contents of `portfolio/dist/` to
 the repository root (including `.nojekyll`), then commit and push the updated files.
 
-## Credits
-
-Customized from [Mahdi Mortazavi's portfolio](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi.github.io),
-built on [Reza Abdollahi's original portfolio](https://github.com/Rezaabdollahi7/portfolio).
-Their window manager, dock, terminal, and mobile architecture are retained.
 Project artwork is illustrative.

@@ -27,12 +27,6 @@ The production output is in `dist/`. Any static host can serve it.
 The Mail app opens the visitor’s email client unless a contact service endpoint
 is configured. No messages are stored or sent by this static site.
 
-## Credits
-
-Customized from [Mahdi Mortazavi’s portfolio](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi.github.io),
-commit c8f7ab825318a50a04e19d6f08f9f3ef6f3adb1f.
-That project builds on [Reza Abdollahi’s original portfolio](https://github.com/Rezaabdollahi7/portfolio).
-Their window manager, dock, terminal, and responsive desktop architecture are retained.
 Project showcase imagery is illustrative; no visitor or client metrics are claimed.
 
 ## GitHub Pages publication
